@@ -1,3 +1,5 @@
+<p align="center"><img src="README-banner.svg" alt="Steam Dota 2 Guide Cleaner" width="100%"></p>
+
 # 🧹 Steam Dota 2 Guide Cleaner
 
 [![Version](https://img.shields.io/github/v/release/Ga4iGnida/steam-dota-guide-cleaner?label=version)](https://github.com/Ga4iGnida/steam-dota-guide-cleaner/releases)

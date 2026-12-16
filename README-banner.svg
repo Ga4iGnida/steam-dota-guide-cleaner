@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#171b17"/><stop offset="1" stop-color="#252a25"/></linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a8c96a"/><stop offset="1" stop-color="#6f9c91"/></linearGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#a8c96a" stop-opacity=".22"/><stop offset="1" stop-color="#a8c96a" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#d7ddce" stroke-opacity=".055" stroke-width="1"/></pattern>
+  </defs>
+  <rect width="1200" height="330" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="330" rx="22" fill="url(#grid)"/>
+  <circle cx="1010" cy="160" r="285" fill="url(#glow)"/>
+  <path d="M0 292H1200" stroke="url(#edge)" stroke-opacity=".8" stroke-width="2"/>
+  <rect x="70" y="62" width="7" height="31" rx="3" fill="#a8c96a"/>
+  <text x="98" y="82" fill="#a8c96a" font-size="15" font-weight="700" letter-spacing="3" font-family="Arial, sans-serif">TAMPERMONKEY USERSCRIPT  /  BULK CLEANUP</text>
+  <text x="94" y="158" fill="#f1eee5" font-size="43" font-weight="700" letter-spacing="-1.5" font-family="Arial, 'Segoe UI', sans-serif">Steam Dota 2 Guide Cleaner</text>
+  <text x="98" y="205" fill="#c1c5bb" font-size="19" font-family="Arial, 'Segoe UI', sans-serif">Clean up years of Steam guide subscriptions</text>
+  <rect x="98" y="249" width="126" height="3" rx="2" fill="#a8c96a"/>
+  <text x="98" y="273" fill="#8f9a8f" font-size="12" letter-spacing="3" font-family="monospace">GA4IGNIDA  /  OPEN SOURCE PROJECT</text>
+  <g transform="translate(805 54)">
+      <rect x="18" y="20" width="270" height="205" rx="13" fill="#202a22" stroke="#6f9c91" stroke-width="2"/>
+      <rect x="18" y="20" width="270" height="35" rx="13" fill="#2b3a2b"/>
+      <circle cx="38" cy="38" r="4" fill="#a8c96a"/><circle cx="53" cy="38" r="4" fill="#718a68"/><circle cx="68" cy="38" r="4" fill="#718a68"/>
+      <g stroke="#53694d" stroke-width="1"><path d="M37 78h150M37 116h150M37 154h150M37 192h150"/></g>
+      <g fill="#a8c96a"><rect x="38" y="68" width="13" height="13" rx="3"/><rect x="38" y="106" width="13" height="13" rx="3"/><rect x="38" y="144" width="13" height="13" rx="3"/><rect x="38" y="182" width="13" height="13" rx="3"/></g>
+      <g fill="#94a58c" opacity=".8"><rect x="62" y="70" width="104" height="8" rx="4"/><rect x="62" y="108" width="126" height="8" rx="4"/><rect x="62" y="146" width="89" height="8" rx="4"/><rect x="62" y="184" width="118" height="8" rx="4"/></g>
+      <path d="M236 78l38 74M224 83l38 74" stroke="#d4e2c2" stroke-width="8" stroke-linecap="round"/>
+      <path d="M215 75l31 -13 21 9 -34 17z" fill="#a8c96a"/>
+    </g>
+  <rect x="1" y="1" width="1198" height="328" rx="21" fill="none" stroke="#ffffff" stroke-opacity=".12"/>
+</svg>
